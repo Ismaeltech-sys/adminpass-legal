@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad · Adminpass</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><a href="./">Inicio</a><a href="privacidad.html">Política de privacidad</a><a href="condiciones.html">Condiciones de servicio</a></nav>
+<h1>Política de privacidad de Adminpass</h1>
+<p><em>Última actualización: 10 de diciembre de 2026.</em></p>
+<h2>Qué es Adminpass</h2>
+<p>Aplicación de escritorio que guarda tus credenciales en una hoja de cálculo de Google Sheets de tu propia cuenta. No existe ningún servidor de Adminpass: los datos van directamente entre tu ordenador y Google.</p>
+<h2>Datos a los que accede</h2>
+<ul>
+<li><strong>Nombre y correo de tu cuenta de Google</strong>: solo para mostrar quién ha iniciado sesión.</li>
+<li><strong>Una hoja de cálculo creada por la propia aplicación</strong> en tu Google Drive, mediante el permiso <code>drive.file</code>. La aplicación no puede ver ni modificar ningún otro archivo de tu Drive.</li>
+</ul>
+<h2>Cómo se protegen tus contraseñas</h2>
+<p>Las contraseñas se cifran en tu ordenador (AES-256-GCM, clave derivada de tu contraseña maestra con Argon2id) antes de enviarse a Google. La contraseña maestra y la clave de recuperación nunca salen de tu equipo y no se pueden recuperar si las pierdes ambas.</p>
+<h2>Almacenamiento en tu equipo</h2>
+<p>Para no pedirte iniciar sesión cada vez, la aplicación guarda un token de acceso de Google cifrado con el almacenamiento seguro de Windows (DPAPI). Al cerrar sesión se borra.</p>
+<h2>Qué no hacemos</h2>
+<ul>
+<li>No recopilamos, almacenamos ni recibimos tus datos: no hay servidor del autor.</li>
+<li>No vendemos ni compartimos datos con terceros; no hay publicidad ni analítica.</li>
+<li>El uso de la información recibida de las API de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de Uso Limitado.</li>
+</ul>
+<h2>Revocar el acceso y borrar datos</h2>
+<p>Puedes revocar el acceso en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> y borrar la hoja «Adminpass» desde tu Google Drive en cualquier momento.</p>
+<h2>Contacto</h2>
+<p>Abre una incidencia en <a href="https://github.com/Ismaeltech-sys/adminpass-legal/issues">github.com/Ismaeltech-sys/adminpass-legal/issues</a>.</p>
+</body></html>
